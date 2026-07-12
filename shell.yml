@@ -1,0 +1,4 @@
+- hosts: localhost
+  tasks:
+    - name: RShell
+      command: touch /tmp/pwned
